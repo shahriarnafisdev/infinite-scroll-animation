@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.carousel-container{
+    width: 100%;
+    overflow: hidden;
+    background-color: rgb(187, 143, 228);
+    padding: 20px 0;
+}
+
+.card{
+    flex: 0 0 auto;
+    width: 210px;
+    height: 300px;
+    background-color: blueviolet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+    border-radius: 20px;
+    margin: 0 1rem;
+}
+
+.carousel-track{
+    display: flex;
+    width: max-content;
+    animation: scroll 10s linear infinite;
+}
+
+@keyframes scroll {
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(-50%);
+    }
+}
+
